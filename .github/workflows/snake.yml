@@ -1,14 +1,13 @@
-name: Generate snake animation
+# Regenerates output/snake.svg in the portfolio palette (white snake, blue contribution dots).
+# Replace your existing snake workflow with this file; the README URL stays the same.
+name: generate snake
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
-
+  schedule:
+    - cron: "0 */12 * * *"
   workflow_dispatch:
-
   push:
-    branches:
-    - master
+    branches: [main]
 
 jobs:
   generate:
@@ -16,17 +15,14 @@ jobs:
       contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 5
-
     steps:
-      - name: generate snake.svg
-        uses: Platane/snk/svg-only@v3
+      - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: dist/snake.svg?palette=github-dark
+          outputs: |
+            dist/snake.svg?color_snake=#F4F4F2&color_dots=#111111,#0f2350,#173f99,#2a63e0,#7aa5ff&color_dot_border=#050505
 
-
-      - name: push snake.svg to the output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+      - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
