@@ -64,8 +64,8 @@ Contributing to [**Meshery**](https://github.com/meshery/meshery), the CNCF clou
 ### `// activity`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=thatquietkid&show_icons=true&include_all_commits=true&count_private=true&hide_rank=false&bg_color=050505&title_color=3D7BFF&text_color=F4F4F2&icon_color=3D7BFF&ring_color=3D7BFF&border_color=232323&border_radius=12&custom_title=%24%20git%20log%20--stat" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=thatquietkid&layout=compact&langs_count=6&card_width=340&bg_color=050505&title_color=3D7BFF&text_color=F4F4F2&border_color=232323&border_radius=12&custom_title=%2F%2F%20most%20used" alt="Top languages" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=thatquietkid&show_icons=true&count_private=true&hide_rank=false&bg_color=050505&title_color=3D7BFF&text_color=F4F4F2&icon_color=3D7BFF&ring_color=3D7BFF&border_color=232323&border_radius=12&custom_title=%24%20git%20log%20--stat" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs?username=thatquietkid&layout=compact&langs_count=6&card_width=340&bg_color=050505&title_color=3D7BFF&text_color=F4F4F2&border_color=232323&border_radius=12&custom_title=%2F%2F%20most%20used" alt="Top languages" />
 </p>
 
 <p align="center">
